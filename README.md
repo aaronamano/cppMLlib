@@ -4,10 +4,10 @@ I'm gonna build my own machine learning library using C++.
 # Features
 ## Regression
 - [x] linear regression function (one feature)
-- [ ] linear regression function (multiple features)
+- [x] linear regression function (multiple features)
 - [ ] polynomial regression
 - [x] gradient descent (one feature)
-- [ ] gradient descent (multiple features)
+- [x] gradient descent (multiple features)
 - [x] mean squared error loss function
 ## Classification
 - [ ] logistic regression
