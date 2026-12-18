@@ -65,7 +65,7 @@ pair<vector<double>, double> multiGradientFunction(vector<double> w, double b, v
 
 };
 
-pair<vector<double>, double> multiGradientDescent(vector<double> w, double b, vector<vector<double>> x_data, vector<double> y_data, double learningRate, int iterations){
+pair<vector<double>, double> multiGradientDescent(vector<double> w, double b, vector<vector<double>> x_data, vector<double> y_data, double learningRate, int iterations, int logEvery){
   for (int i = 0; i < iterations; i++)
   {
     auto gradients = multiGradientFunction(w, b, x_data, y_data);
@@ -76,6 +76,11 @@ pair<vector<double>, double> multiGradientDescent(vector<double> w, double b, ve
     }
     
     b -= learningRate * gradients.second;
+    if (logEvery > 0 && (i + 1) % logEvery == 0) {
+      cout << "Iteration " << i + 1
+           << " | Training loss (half MSE): "
+           << multiMeanSquaredError(w, b, x_data, y_data) << '\n';
+    }
   }
 
   return {w, b};

@@ -15,3 +15,16 @@ I'm gonna build my own machine learning library using C++.
 
 ## Miscellaneous
 - [ ] softmax regression
+
+# Compile and run instructions
+Compile:
+```bash
+clang++ -std=c++17 -Iinclude examples/housing.cpp src/*.cpp -o build/housing
+clang++ -std=c++17 -Iinclude tests/stars_test.cpp src/*.cpp -o build/stars_test
+```
+
+Run:
+```bash
+./build/housing
+./build/stars_test data/Stars.csv
+```
