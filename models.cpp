@@ -15,3 +15,13 @@ double multiLinearFunction(vector<double> w, double b, vector<double> x){
   return res;
 
 };
+
+double logisticFunction(double w, double b, double x){
+  double z = linearFunction(w, b, x);
+  return 1 / (1 + exp(-z));
+};
+
+double multiLogisticFunction(vector<double> w, double b, vector<double> x){
+  double z = multiLinearFunction(w, b, x);
+  return 1 / (1 + exp(-z));
+}
