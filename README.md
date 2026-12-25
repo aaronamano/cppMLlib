@@ -20,11 +20,13 @@ I'm gonna build my own machine learning library using C++.
 Compile:
 ```bash
 clang++ -std=c++17 -Iinclude examples/housing.cpp src/*.cpp -o build/housing
+clang++ -std=c++17 -Iinclude examples/tumors.cpp src/*.cpp -o build/tumors
 clang++ -std=c++17 -Iinclude tests/stars_test.cpp src/*.cpp -o build/stars_test
 ```
 
 Run:
 ```bash
 ./build/housing
+./build/tumors
 ./build/stars_test data/Stars.csv
 ```

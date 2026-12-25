@@ -1,4 +1,5 @@
 #include "models.h"
+#include <cmath>
 
 double linearFunction(double w, double b, double x)
 {
